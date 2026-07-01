@@ -1,0 +1,90 @@
+# Licenses
+
+This repository contains materials under two licenses:
+
+## 1. Reading Passages and Questions: CC BY-SA 4.0
+
+**Files covered:**
+- final_passages_and_questions.txt
+- All files in data/onestop-qa/
+
+**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+This is a human-readable summary (not a substitute for the license):
+
+**You are free to:**
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
+
+**Under the following terms:**
+- **Attribution** — You must give appropriate credit to:
+  - Berzak, Y., Malmaud, J., & Levy, R. (2020). STARC: Structured Annotations for Reading Comprehension. ACL 2020.
+  - Vajjala, S., & Lučić, I. (2018). OneStopEnglish corpus. BEA @ NAACL 2018.
+  - This repository (if you use the matched selection)
+
+- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+**Full license text:** https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+---
+
+## 2. Analysis Code: MIT License
+
+**Files covered:**
+- All Python scripts (*.py)
+- Documentation files (*.md, except passages)
+
+MIT License
+
+Copyright (c) 2026 [YOUR NAME]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Original Source Attributions
+
+### OneStopQA Corpus
+- **Authors:** Yevgeni Berzak, Jonathan Malmaud, Roger Levy
+- **License:** CC BY-SA 4.0
+- **Citation:** Berzak, Y., Malmaud, J., & Levy, R. (2020). STARC: Structured Annotations for Reading Comprehension. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (pp. 5726–5739).
+- **Repository:** https://github.com/berzak/onestop-qa
+
+### OneStopEnglish Corpus
+- **Authors:** Sowmya Vajjala, Ivana Lučić
+- **License:** CC BY-SA 4.0
+- **Citation:** Vajjala, S., & Lučić, I. (2018). OneStopEnglish corpus: A new corpus for automatic readability assessment and text simplification. In Proceedings of the Thirteenth Workshop on Innovative Use of NLP for Building Educational Applications (pp. 297–304).
+- **Repository:** https://github.com/nishkalavallabhi/OneStopEnglishCorpus
+
+### Guardian Articles
+- Original news articles © Guardian News & Media Ltd
+- Simplified versions created by OneStopEnglish teacher contributors
+- Used under CC BY-SA 4.0 license
+
+---
+
+## How to Attribute
+
+When using these materials in publications:
+
+**For the passages:**
+> Reading passages were selected from the OneStopQA corpus (Berzak et al., 2020), which provides Guardian news articles simplified by teachers for the OneStopEnglish corpus (Vajjala & Lučić, 2018). Passages were matched on empirical difficulty using methods from [YOUR REPO URL].
+
+**For the analysis code:**
+> Passage and question selection code is available at [YOUR REPO URL] under MIT License.

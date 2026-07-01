@@ -1,0 +1,5 @@
+passage_id,article_num,title,accuracy,rt_per_word,flesch_kincaid_grade,flesch_reading_ease,dale_chall_score,n_responses,composite_difficulty,topic
+os09_Why-you-should-start-work-at-10am,9,Why you should start work at 10am,0.8788,559.46,8.22,65.84,9.70,33,-0.146,Sleep/work science
+os04_Will-drones-soon-be-delivering-packages-to-your-doorstep,4,Will drones soon be delivering packages to your doorstep,0.8462,509.19,10.16,57.80,9.75,39,-0.127,Technology
+os10_The-Greek-island-where-time-is-running-out,10,The Greek island where time is running out,0.8000,439.21,12.73,55.48,9.47,45,-0.094,Economics/society
+os15_A-new-form-of-lie-detector-test,15,A new form of lie detector test,0.8205,486.80,10.47,53.53,10.81,39,-0.016,Psychology/technology

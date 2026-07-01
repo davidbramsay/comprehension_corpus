@@ -1,0 +1,628 @@
+================================================================================
+DIFFICULTY-MATCHED PASSAGES AND QUESTIONS
+================================================================================
+
+Reading Level: Advanced
+Questions per passage: 10
+
+Question Selection Method: STRATIFIED DIFFICULTY MATCHING WITH CROSS-PASSAGE BALANCING
+  - Questions stratified by difficulty: easy (QA acc > 0.75), medium (0.50-0.75), hard (< 0.50)
+  - Within-stratum selection prioritized passage-dependent questions (guess acc < 0.5)
+  - Cross-passage balancing optimized to minimize SD of mean difficulties
+  - Target distribution: ~3-6 easy, ~2-5 medium, ~0-2 hard per passage (varies by availability)
+  - Achieved: Excellent difficulty matching (SD of mean difficulties = 0.047)
+
+================================================================================
+PASSAGE: os09_Why-you-should-start-work-at-10am
+Title: Why you should start work at 10am
+================================================================================
+
+--- FULL PASSAGE TEXT (Advanced Level) ---
+
+Lots of us know we are sleep-deprived, but imagine if we could fix it with a
+fairly simple solution: getting up later. In a speech at the British Science
+Festival, Dr. Paul Kelley, clinical research associate at the Sleep and
+Circadian Neuroscience Institute at Oxford University, called for schools to
+stagger their starting times to work with the natural biological rhythms of
+their students. It would improve cognitive performance, exam results and
+students’ health (sleep deprivation has been linked with diabetes, depression,
+obesity and an impaired immune system). It follows a paper, published in 2014,
+in which he noted that, when children are around ten, their biological wake-up
+time is about 6.30am; at 16, this rises to 8am; and, at 18, someone you may
+think of as a lazy teenager actually has a natural waking hour of 9am. The
+conventional school starting time works for 10-year-olds but not 16- to
+18-year-olds. For the older teenagers, it might be more sensible to start the
+school day at 11am or even later. “A 7am alarm call for older adolescents,”
+Kelley and his colleagues pointed out in the paper, “is the equivalent of a
+4.30am start for a teacher in their 50s.” He says it’s not as simple as
+persuading teenagers to go to bed earlier. “The body’s natural rhythm is
+controlled by a particular kind of light,” says Kelley. “The eye doesn’t just
+contain rods and cones; it contains cells that then report to the
+suprachiasmatic nuclei in the hypothalamus.” This part of the brain controls
+our circadian rhythms over a 24-hour cycle. It’s like saying: ‘Why can’t you
+control your heartbeat?’” But it isn’t just students who would benefit from a
+later start. Kelley says the working day should be more forgiving of our
+natural rhythms. Describing the average sleep loss per night for different age
+groups, he says: “Between 14 and 24, it’s more than two hours. For people aged
+between 24 and about 30 or 35, it’s about an hour and a half. That can continue
+up until you’re about 55 when it’s in balance again. The 10-year-old and
+55-year-old wake and sleep naturally at the same time.” This might be why, he
+adds, the traditional nine to five is so ingrained; it is maintained by bosses,
+many of them in their mid-50s and upwards because “it is best for them”. So,
+should workplaces have staggered starting times, too? Should those in their 50s
+and above come in at 8am, while those in their 30s start at 10am and the
+teenage intern or apprentice be encouraged to turn up at 11am? Kelley says that
+synchronized hours could have “many positive consequences. The positive side of
+this is people’s performance, mood and health will improve. It’s very uplifting
+in a way because it’s a solution that will make people less ill, and happier
+and better at what they do.” There would probably be fewer accidents as drivers
+would be more alert, he says. It could spell the end of rush hour as people
+stagger their work and school-run times. A later start to the day for many,
+says Kelley, “is something that would benefit everyone, particularly families.
+Parents go and try to wake up teenagers who are waking up three hours too
+early. It creates tensions for everybody.” So, what time does Kelley start
+work? “I am 67 so that means I’m back to being ten years old and I get up just
+after six. I wake naturally.” And, yes, he says he finds the start of his
+working day much easier now than he did when he was younger.
+
+--- QUESTION SELECTION (selected 10 of 18 total) ---
+
+Difficulty Distribution:
+  Easy (QA acc > 0.75):     6 questions
+  Medium (QA acc 0.50-0.75): 4 questions
+  Hard (QA acc < 0.50):     0 questions
+
+  Mean difficulty:  0.133
+  SD difficulty:    0.172
+  Mean QA accuracy: 0.867
+  Range:            0.67 - 1.00
+
+Passage-dependence:
+  Mean guess accuracy: 0.167
+  Questions with guess_acc=0.00: 5/10
+
+--- COMPREHENSION QUESTIONS ---
+
+Question 1: Why does Kelley mention teachers in their 50s?
+  a) To explain how unnatural it is for teenagers to wake up at 7am
+     [CORRECT ANSWER per STARC schema]
+  b) To show how teachers are suffering due to the current school start time
+  c) To argue that teenagers are lazy in comparison to their teachers
+  d) To show that teachers agree with the observations Kelley makes
+
+Question 2: Starting in adolescence, how does a person’s average sleep loss per night change as they age, according to Kelley?
+  a) It decreases as they age, balancing around when they reach the age of 55
+     [CORRECT ANSWER per STARC schema]
+  b) It increases as they age until they reach the age of 55
+  c) It continually adjusts to the hours of their working day until they reach the age of 55
+  d) It highly depends on the individual
+
+Question 3: According to Kelley, how will staggered starting times affect employees?
+  a) They will be happier and healthier
+     [CORRECT ANSWER per STARC schema]
+  b) They will find more creative solutions to problems
+  c) People will be more synchronized and thus have better teamwork
+  d) They will have an easier time commuting to work
+
+Question 4: What does Kelly say about the wake-up time of 18-year-olds?
+  a) It is naturally around 9am
+     [CORRECT ANSWER per STARC schema]
+  b) It depends on how lazy they are
+  c) It is similar to the natural waking time of teachers
+  d) It naturally varies over the course of the week
+
+Question 5: Who has a greater average sleep loss than a 24 year old person?
+  a) A 14-year-old person
+     [CORRECT ANSWER per STARC schema]
+  b) A 30-year-old person
+  c) A 30-year-old person who is a student
+  d) A 70-year-old person
+
+Question 6: What does Kelley say is critical to people’s sleep rhythms?
+  a) Certain types of light
+     [CORRECT ANSWER per STARC schema]
+  b) Going to bed earlier
+  c) Heart rate
+  d) Physical exercise
+
+Question 7: According to Kelley, how would staggered starting times benefit workplaces?
+  a) Work would be done more effectively
+     [CORRECT ANSWER per STARC schema]
+  b) Workspaces could stay open longer
+  c) More 50-year-olds would be employed
+  d) Lunch breaks would become shorter
+
+Question 8: How did Dr. Paul Kelley convey his opinion on staggering school starting times?
+  a) Through a talk at the British Science Festival
+     [CORRECT ANSWER per STARC schema]
+  b) Through a lecture at Oxford University
+  c) Through a lecture at a health seminar
+  d) Through an article published on BBC News
+
+Question 9: What are some of the effects of following Dr. Kelley’s suggestion?
+  a) Better performance at school and improved health
+     [CORRECT ANSWER per STARC schema]
+  b) Lower risk of diabetes, depression and obesity at the expense of performance at school
+  c) A change in natural sleep rhythms
+  d) Increased sense of fulfillment and happiness
+
+Question 10: What does Kelley state about people’s natural wake-up times?
+  a) 10-year-olds naturally wake up earlier than 18-year-olds
+     [CORRECT ANSWER per STARC schema]
+  b) 18-year-olds naturally wake up earlier than 10-year-olds
+  c) Both children and teenagers would benefit from a school day that starts at 11am or later
+  d) People’s natural wake-up times depends on the time they go to bed
+
+
+================================================================================
+PASSAGE: os04_Will-drones-soon-be-delivering-packages-to-your-doorstep
+Title: Will drones soon be delivering packages to your doorstep
+================================================================================
+
+--- FULL PASSAGE TEXT (Advanced Level) ---
+
+How far away are we from a world where drones deliver packages? If Amazon is to
+be believed, not far at all. Others are not so sure: technical progress past
+this point isn’t merely a matter of invention; it’s a matter of public safety.
+Paul Misener, Amazon’s vice-president of global public policy, told a
+congressional hearing recently that his company would be ready as soon as all
+the rules were in place. The Federal Aviation Authority (FAA) will finally have
+regulations governing the commercial use of unmanned aircraft by June 2016. But
+the technology has a long way to go before then and larger machines aren’t
+airway-legal at all yet – only drones up to 25kg will be covered and the FAA
+points out in the proposed rules that, if you’re going to crowd the skies with
+radio-controlled flying robots, they had better all be using different radio
+frequencies that nobody can jam or hijack. Professor Sanjiv Singh, who runs a
+cargo delivery company called NearEarth, said that piloting a state-of-the-art
+drone was a little more like leaving it a trail of breadcrumbs: go to this
+altitude, perform this short task, go back home. But even short flights from a
+mobile landing pad pose serious logistical problems, he said. “They’re not
+proposing to deliver from one uninhabited place to another uninhabited place;
+they’re proposing to deliver from a warehouse to where the consumer is, which
+is likely an urban area,” he said. “There are going to be hazards along the way
+that the vehicle is going to have to detect. Maybe there will be terrain that
+the map doesn’t know about. Even then, maybe there’s construction equipment
+that wasn’t there but is there now. Maybe GPS signals are blocked, in which
+case it’s going to have an incorrect idea about where it is.” All this is
+surmountable, he said – but it’s difficult. One major problem is maintaining
+radio contact with a drone and planning for what happens if that contact
+breaks. “If you have an off-the-shelf UAV (unmanned aerial vehicle), it’ll just
+keep going and crash into the ground,” said roboticist Daniel Huber.
+“Technologically, most of the things that are needed for this are in place,”
+said Huber. He is working on a program that proposes using drones to inspect
+infrastructure – pipelines, telephone lines, bridges and so on. “We’ve
+developed an exploration algorithm where you draw a box around an area and
+it’ll autonomously fly around that area and look at every surface and then
+report back.” Huber said about Amazon: “I have heard them say that many
+packages are lightweight – a drone can carry a kilogram for 15 minutes. If you
+have a vehicle that can go into a neighborhood, it can deliver from that base.
+You need a 15-minute distance and typical off-the-shelf drones have about that
+distance.” It’s one way, he said, of making sure the surrounding population is
+relatively safe. “The larger the distance the drone travels, the more dangerous
+it becomes.” Of course, safety remains a major concern – Singh points out that,
+for a commercial aircraft to be considered skyworthy, it has to prove a rate of
+one serious failure every one million hours. Drones, he said, are “one or two
+orders of magnitude away” from that benchmark. “The Reaper drone has one
+failure in 10,000 hours,” Singh said. An oil leak, by the way, doesn’t count as
+catastrophic failure – something has to fall out of the sky. Part of this is
+simply that air travel is inherently dangerous and, thus, standards are much
+higher. “If you fly commercial airlines, often they’ll say, ’Oh, a small
+component has failed – we have to go back to the gate,’” Singh said. “And
+that’s an established industry with 60 years of legacy! I shudder to think that
+one of these things might come down on a crowded highway.” Part of the
+solution, Singh said, is comprehensive contingency planning: “If things fail,
+the vehicle has to do something reasonable.”
+
+--- QUESTION SELECTION (selected 10 of 15 total) ---
+
+Difficulty Distribution:
+  Easy (QA acc > 0.75):     6 questions
+  Medium (QA acc 0.50-0.75): 2 questions
+  Hard (QA acc < 0.50):     2 questions
+
+  Mean difficulty:  0.200
+  SD difficulty:    0.281
+  Mean QA accuracy: 0.800
+  Range:            0.33 - 1.00
+
+Passage-dependence:
+  Mean guess accuracy: 0.050
+  Questions with guess_acc=0.00: 9/10
+
+--- COMPREHENSION QUESTIONS ---
+
+Question 1: What will be included in FAA’s new drone rules regarding radio frequencies?
+  a) All drones must operate at different radio frequencies
+     [CORRECT ANSWER per STARC schema]
+  b) Drones that were jammed or hijacked must switch to a different frequency
+  c) Drones over 25kg will have their own frequency bandwidth
+  d) Not all frequencies will be allowed to be used by drones
+
+Question 2: When will the FAA release regulations on drones?
+  a) June 2016, or before
+     [CORRECT ANSWER per STARC schema]
+  b) After June 2016
+  c) Soon, but the exact date is not specified
+  d) They were already released at the time this article was written
+
+Question 3: What currently happens to a typical drone if it loses contact with its human operator?
+  a) It will collide with the ground
+     [CORRECT ANSWER per STARC schema]
+  b) It will crash into an obstacle
+  c) It will fly around a certain area and look at every surface for a proper landing site
+  d) It will automatically return to its launch site
+
+Question 4: What is Huber working on to improve drone technology?
+  a) A program that makes drones check every surface of a given area
+     [CORRECT ANSWER per STARC schema]
+  b) A program that will enable checking the condition of drones on various surfaces
+  c) A program that prevents the drone from crashing into the ground
+  d) A program that helps the drone fly longer distances
+
+Question 5: What does Singh say drones should do to improve safety?
+  a) They should have a strategy for handling all circumstances
+     [CORRECT ANSWER per STARC schema]
+  b) They should have built-in responses to common problems
+  c) They should always return to their base if a problem occurs
+  d) They should land immediately in the event of a problem
+
+Question 6: When does Amazon claim it will be ready to deliver packages using drones?
+  a) Once the FFA releases their rules
+     [CORRECT ANSWER per STARC schema]
+  b) Once the FFA approves Amazon’s existing drones
+  c) Amazon says it is not sure when this will happen
+  d) Once the FFA regulations are approved by Congress in 2017
+
+Question 7: Why does Singh bring up the example of passenger airplanes?
+  a) To show how many precautions people take when dealing with aircraft
+     [CORRECT ANSWER per STARC schema]
+  b) To demonstrate how often airplane parts fail
+  c) To demonstrate how drones should perform when they need to come down on a busy highway
+  d) To point out how small drones are compared to typical airplanes
+
+Question 8: What will Huber’s program enable drones to do?
+  a) Examine facilities like bridges and telephone lines
+     [CORRECT ANSWER per STARC schema]
+  b) Fly more safely around certain dangerous areas
+  c) Identify interfering radio signals and antennas
+  d) Identify mountains and hills
+
+Question 9: What determines if a passenger plane is allowed to operate?
+  a) The number of serious failures every one million hours
+     [CORRECT ANSWER per STARC schema]
+  b) The number of minor failures every one million hours
+  c) The number of serious failures every 10,000 hours
+  d) The number of times it has been inspected within one week prior to take off
+
+Question 10: What is one way to increase drone safety, according to Huber?
+  a) Have drones fly shorter distances
+     [CORRECT ANSWER per STARC schema]
+  b) Require drones to report their status every 15 minutes
+  c) Prevent drones from delivering packages from vehicles
+  d) Inspect drones more frequently
+
+
+================================================================================
+PASSAGE: os10_The-Greek-island-where-time-is-running-out
+Title: The Greek island where time is running out
+================================================================================
+
+--- FULL PASSAGE TEXT (Advanced Level) ---
+
+Agios Efstratios is so remote, so forgotten by the banks, the government and
+most of the modern world that the mobile phone network can’t process data and
+there isn’t a single ATM or credit-card machine on the island. Before Greece
+was plunged into financial chaos, residents of this tranquil outpost in the
+northern Aegean managed quite well. They did their banking at the post office
+and the few dozen rooms to rent were booked out every summer with people who
+had heard – by word of mouth – of its spectacular empty beaches, clear seas and
+fresh seafood. But, because the island still runs on cash, the closure of banks
+nationwide has been devastating. Residents have been forced to make nine-hour
+round trips to the nearest big island to get cash and Greek visitors say they
+can’t get together enough cash to come. “Tourist numbers are down 80% this
+year,” said Mayor Maria Kakali, in an office in the village where she grew up,
+home to around 200 people. “Even people born here and living in Athens, who
+have their own places on the island, aren’t coming.” Kakali has badgered the
+government and a major Greek bank into promising an ATM within weeks but she
+still feels it may come too late for this season on an island where tourism
+dwarfs the two other sources of income: fishing and agriculture: “We have
+almost no reservations in August, when usually we have people calling us up
+asking to find a room and we can’t help them.” A hard winter ahead may be
+slightly improved by 50 workers billeted in the village to expand the harbor
+but there is an even bigger crisis looming because the government has said it
+will end a decades-old tax break for islands. Created to help island
+communities survive when they were suffering mass emigration, a lower sales tax
+contained the costs of living in places where everything had to be imported and
+made tourism more affordable. Tourist favorites such as Mykonos fear that
+losing the tax breaks will make it hard for them to compete with Turkey but,
+for Agios Efstratios, it poses a far greater threat. “If we have to pay a tax
+of 23%, I’m sorry to say it but we will all die on the island,” says Kakali.
+Food and fuel are already more expensive than on mainland Greece, there are no
+economies of scale and little economic flexibility on an island which, even in
+summer, has only three shops, two restaurants and not a single official hotel.
+“This is an expensive island. Everything, even milk or bread, has changed hands
+three or four times before it gets to us and each middleman has to take a
+profit,” said Provatas Costas, a 58-year-old fisherman. For Agios Efstratios
+and its closest large neighbor, Lemnos, the timing of the crisis is
+particularly cruel. They were condemned to relative obscurity for years in part
+because they are served by slow and unreliable ferries. In 2015, the government
+had finally given the contract to a new, efficient company, drawing floods of
+new visitors to explore the islands’ largely overlooked charms, before the bank
+controls hit. “This season started out as the best season in 30 years and, in
+one week, became the worst,” said Atzamis Konstantinos, a travel agent in
+Lemnos who used to earn €15,000 a month as a captain of petroleum tankers and
+other large ships but came home because he missed it so much. Lemnos has dozens
+of wild beaches, where even at the height of summer you can swim and sunbathe
+virtually alone, a small nightlife scene, and numerous cultural sites. Lemnos
+is the eighth largest island in Greece so it is in line for the first round of
+tax increases in autumn 2015 but far less wealthy than many smaller ones. It
+has just over 3,000 beds for visitors, compared with tens of thousands on an
+island such as Rhodes. Its councilors say that they will fight the tax rise,
+although none can say how. “We have been suffering economically in recent years
+and, now, we will suffer more,” said Lemnos Mayor, Dimitris Marinakis. “When
+there is not enough money, you reduce your consumption and therefore the whole
+economy declines.” If taxes go up, even more young people will leave, warns
+Mayor Kakali, who has devoted her year in office to improving education on the
+island to help keep it an attractive place for families. Because it is one of
+the smallest islands, Agios Efstratios has until 2017 before the rise is due to
+come in, so Kakali hopes that the roller coaster of Greek politics means it yet
+may be spared. If not, though, she plans to travel to Athens to remind the
+distant government what the tax rise would cost. “The truth is the government
+doesn’t pay much attention to the islands of the north Aegean,” she said, “so I
+would take all the kids from our school to the gates of parliament, to tell
+them: ‘There is still life in these islands’.”
+
+--- QUESTION SELECTION (selected 10 of 21 total) ---
+
+Difficulty Distribution:
+  Easy (QA acc > 0.75):     4 questions
+  Medium (QA acc 0.50-0.75): 5 questions
+  Hard (QA acc < 0.50):     1 questions
+
+  Mean difficulty:  0.233
+  SD difficulty:    0.225
+  Mean QA accuracy: 0.767
+  Range:            0.33 - 1.00
+
+Passage-dependence:
+  Mean guess accuracy: 0.133
+  Questions with guess_acc=0.00: 6/10
+
+--- COMPREHENSION QUESTIONS ---
+
+Question 1: What is among the primary attractions of Lemnos?
+  a) A large number of cultural destinations
+     [CORRECT ANSWER per STARC schema]
+  b) Beaches constantly full of locals and tourists
+  c) 3,000 luxury hotels
+  d) Highly-regarded restaurants
+
+Question 2: What will Kakali do if Agios Efstratios has to pay the proposed tax increase?
+  a) Visit the government with kids from Agios Efstratios
+     [CORRECT ANSWER per STARC schema]
+  b) Invite parliament members to visit schools in Agios Efstratios
+  c) Encourage young people to leave Agios Efstratios
+  d) Resign from her position to protest the government
+
+Question 3: What event dramatically reduced the quality of life for residents in Agios Efstratios?
+  a) The financial crisis that occurred in the country
+     [CORRECT ANSWER per STARC schema]
+  b) A storm in the northern Aegean sea that devastated the island
+  c) The removal of ATM machines from the island
+  d) The installment of a new government
+
+Question 4: Why do Greek visitors no longer come to the island?
+  a) They do not have enough physical money
+     [CORRECT ANSWER per STARC schema]
+  b) They can’t afford the trip
+  c) It is 9 hours away from the closest island
+  d) Travel agents no longer recommend it as an attractive destination
+
+Question 5: Why does Lemnos have to pay the first round of tax increases?
+  a) It is one of the largest islands in Greece
+     [CORRECT ANSWER per STARC schema]
+  b) It is the eighth most visited island in Greece
+  c) It has a large number of cultural sites
+  d) It is one of the richest islands in Greece
+
+Question 6: What does Kakali hope will happen by 2017?
+  a) The planned tax increase for Agios Efstratios will be cancelled
+     [CORRECT ANSWER per STARC schema]
+  b) Greek politicians will start paying more taxes
+  c) Government officials in Athens will invite Kakali to discuss the island’s situation
+  d) More hotels will be built in Agios Efstratios
+
+Question 7: Are there many hotels in Agios Efstratios?
+  a) No, as there are only a small number of rooms for rent
+     [CORRECT ANSWER per STARC schema]
+  b) No, the beaches are empty of hotels
+  c) Yes, they are all in remote locations
+  d) Yes, the island has several 5-star resorts
+
+Question 8: What is the upcoming “bigger crisis”?
+  a) Islands will have to pay additional taxes
+     [CORRECT ANSWER per STARC schema]
+  b) The government will end taxes for tourists visiting the island
+  c) The removal of ATMs from the island
+  d) The Greek government will shut down in the summer
+
+Question 9: How has the closure of Greek banks affected the local residents of the island?
+  a) They have to make long trips to another island to get money
+     [CORRECT ANSWER per STARC schema]
+  b) They have to go to the biggest Greek island for banking services
+  c) Some have moved to Athens to earn more money
+  d) All the bank workers on the island lost their jobs
+
+Question 10: What was true about tourism in Agios Efstratios before the recent financial crisis?
+  a) A small number of tourists visited Agios Efstratios each summer
+     [CORRECT ANSWER per STARC schema]
+  b) Tourists overcrowded Agios Efstratios
+  c) Agios Efstratios was so remote that tourists were not able to access it
+  d) Many tourism agencies gave awards to Agios Efstratios
+
+
+================================================================================
+PASSAGE: os15_A-new-form-of-lie-detector-test
+Title: A new form of lie detector test
+================================================================================
+
+--- FULL PASSAGE TEXT (Advanced Level) ---
+
+Police and intelligence agencies around the world have, for almost 100 years,
+relied on polygraphs as lie detectors to help convict criminals or unearth
+spies and traitors. The polygraph is beloved of the movies, with countless
+dramatic moments showing the guilty sweating profusely as they are hooked up.
+But the invention could soon be defunct. Researchers in Britain and the
+Netherlands have made a breakthrough, developing a method with a success rate
+in tests of over 70% that could be in use in police stations around the world
+within a decade. Rather than relying on facial tics, talking too much or waving
+of arms – all seen as tell-tale signs of lying – the new method involves
+monitoring full-body motions to provide an indicator of signs of guilty
+feelings. The polygraph is widely used in the US in criminal and other cases
+and for security clearance for the FBI and CIA but is much less popular in
+Europe. There has been a lot of skepticism in the scientific and legal
+communities about its reliability. By contrast, the new method developed by the
+researchers has performed well in experiments. The basic premise is that liars
+fidget more and so the use of an all-body motion suit – the kind used in films
+to create computer-generated characters – will pick this up. One of the
+research team, Ross Anderson, said: “Decades of deception research show that
+the interviewer will tell truth from lies only slightly better than random.” He
+said the new method, by contrast, achieved a reliability rating of over 70%. In
+some tests, the team has already achieved more than 80%. Anderson said: “The
+takeaway message is that guilty people fidget more and we can measure this
+robustly.” The polygraph was created in 1921 by policeman John Larson, based on
+research by the psychologist William Marston. It records changes in pulse,
+blood pressure, sweating and breathing to ascertain whether a subject is lying.
+While cinema depictions suggest the device is near-infallible, the US Supreme
+Court ruled, in 1998, that there was no consensus that the polygraph was
+reliable, a finding supported by the US National Academy of Scientists in 2003.
+The experiment carried out by Anderson and his colleagues involved 180 students
+and employees at Lancaster University, of which half were told to tell the
+truth and half to lie. They were each paid £7.50 for their participation in the
+70-minute experiment, involving two tests. Some were interviewed about a
+computer game Never End, which they played for seven minutes, while others lied
+about playing it, having only been shown notes about it. The second test
+involved a lost wallet containing £5. Some were asked to bring the wallet to a
+lost-and-found box while others hid it and lied about it. “Overall, we
+correctly classified 82.2% (truths: 88.9%; lies: 75.6%) of the interviewees as
+either being truthful or deceptive based on the combined movement in their
+individual limbs,” the report says. Anderson said: “Our first attempt looked at
+the extent to which different body parts and body signals indicated deception.
+It turned out that liars wave their arms more but, again, this is only at the
+55% level that you can get from a conventional polygraph. The pay dirt was when
+we considered total body motion. That turns out to tell truth from lies over
+70% of the time.” The use of all-body suits is expensive – they cost about
+£30,000 – and can be uncomfortable, and Anderson and his colleagues are now
+looking at low-cost alternatives. These include using motion-sensing technology
+from computer games, such as the Kinect camera devices developed by Microsoft
+for the Xbox console.
+
+--- QUESTION SELECTION (selected 10 of 15 total) ---
+
+Difficulty Distribution:
+  Easy (QA acc > 0.75):     5 questions
+  Medium (QA acc 0.50-0.75): 4 questions
+  Hard (QA acc < 0.50):     0 questions
+
+  Mean difficulty:  0.233
+  SD difficulty:    0.316
+  Mean QA accuracy: 0.767
+  Range:            0.00 - 1.00
+
+Passage-dependence:
+  Mean guess accuracy: 0.133
+  Questions with guess_acc=0.00: 6/10
+
+--- COMPREHENSION QUESTIONS ---
+
+Question 1: What does the new method of lie detection monitor that the polygraph does not?
+  a) Motions in the entire body
+     [CORRECT ANSWER per STARC schema]
+  b) Talking too much and arm waving
+  c) Body responses to statements about events within a period of ten years
+  d) Body temperature
+
+Question 2: When are police stations expected to start using the new lie detection method?
+  a) Within 10 years
+     [CORRECT ANSWER per STARC schema]
+  b) Once it reaches an accuracy of at least 70%
+  c) Once it is able to track the movements of the entire body
+  d) It is already in use in many police stations
+
+Question 3: What did participants lie about in the Never End game experiment?
+  a) Whether they played the game
+     [CORRECT ANSWER per STARC schema]
+  b) The duration of the game
+  c) Being paid £5 to play the game
+  d) Their position on the game’s leaderboard
+
+Question 4: Who first stated that the polygraph might not be reliable?
+  a) The Supreme Court of the United States
+     [CORRECT ANSWER per STARC schema]
+  b) The National Academy of Scientists
+  c) The psychologist William Martson
+  d) The Federal Bureau of Intelligence
+
+Question 5: Which of the following is true about body suits?
+  a) They cost a lot of money
+     [CORRECT ANSWER per STARC schema]
+  b) They are comfortable
+  c) They were inspired by game consoles
+  d) They are very durable
+
+Question 6: What can an all-body suit be used for?
+  a) Create computer-generated characters
+     [CORRECT ANSWER per STARC schema]
+  b) Influence liars to fidget more
+  c) Protect FBI and CIA agents
+  d) Protect the body in cold weather
+
+Question 7: What does Anderson say can be measured now?
+  a) Body motions that show whether someone is guilty
+     [CORRECT ANSWER per STARC schema]
+  b) Whether fidgeting causes people to feel guilty
+  c) The reliability of the polygraph in determining if someone is guilty
+  d) Small changes in breathing rate that show if someone is guilty
+
+Question 8: When is the new lie detection method expected to work with over 70% accuracy?
+  a) It has already achieved this accuracy level in tests
+     [CORRECT ANSWER per STARC schema]
+  b) Within ten years
+  c) Once it is modified to monitor movements of the entire body
+  d) It is currently not known
+
+Question 9: What position does Ross Anderson hold?
+  a) A researcher on the team developing the new method for lie-detection
+     [CORRECT ANSWER per STARC schema]
+  b) A test participant whose lies the new method could correctly detect 80% of the time
+  c) A special effects editor who creates computer generated characters for tests
+  d) A director of an organization looking to refine interrogation methods
+
+Question 10: Who was John Larson?
+  a) A policeman who developed a lie-detection method
+     [CORRECT ANSWER per STARC schema]
+  b) A psychologist who created the polygraph
+  c) A US Supreme Court judge who ruled on the reliability of the polygraph
+  d) A 21st century researcher working on new methods of lie detection
+
+
+================================================================================
+CROSS-PASSAGE MATCHING QUALITY
+================================================================================
+
+Question Difficulty by Passage:
+
+  os09: Mean difficulty=0.133 (SD=0.172), Easy/Med/Hard=6/4/0
+  os04: Mean difficulty=0.200 (SD=0.281), Easy/Med/Hard=6/2/2
+  os10: Mean difficulty=0.233 (SD=0.225), Easy/Med/Hard=4/5/1
+  os15: Mean difficulty=0.233 (SD=0.316), Easy/Med/Hard=5/4/0
+
+Matching Quality Metrics:
+  Range of mean difficulties: 0.133 - 0.233
+  SD of mean difficulties:    0.047
+  Range of SDs:               0.172 - 0.316
+
+Result: EXCELLENT match
+  (SD of means < 0.05 = excellent, < 0.10 = good, < 0.15 = moderate)
+
+Saved: question_difficulty_summary.csv

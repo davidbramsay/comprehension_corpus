@@ -1,0 +1,4 @@
+pandas>=1.5
+numpy>=1.23
+# optional, for the readability cross-check task in PROMPT.md:
+# textstat>=0.7
